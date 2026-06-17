@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* =============================================================================
+   coordinators.pro theme
+   orange primary (#F26B21) · navy dark (#1B2A4A) · clean rounded cards
+   ============================================================================= */
+@theme {
+  --color-brand: #f26b21;
+  --color-brand-dark: #d65a13;
+  --color-brand-light: #fef1e9;
+  --color-navy: #1b2a4a;
+  --color-navy-light: #2a3d63;
+  --color-navy-soft: #5b6781;
+  --color-cloud: #f6f8fb;
+  --color-line: #e6eaf1;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --radius-card: 1rem;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #1b2a4a;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Brand focus ring for interactive elements */
+.focus-brand:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
